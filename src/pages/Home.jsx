@@ -29,7 +29,7 @@ export default function Home() {
 
           {/* Subtitle */}
           <p className="mt-4 text-base sm:text-lg text-gray-700 max-w-lg font-mono">
-            Hey there! I'm Talkie a frindly Ro-Bot 🤖. <br /> Ask questions,
+            Hey there! I'm Talkie a friendly Ro-Bot 🤖. <br /> Ask questions,
             chat, or just explore ideas.
           </p>
 
